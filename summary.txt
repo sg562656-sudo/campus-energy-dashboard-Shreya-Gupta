@@ -1,0 +1,13 @@
+Campus Energy Summary - Generated: 2025-12-04T13:29:15.491444
+----------------------------------------------------------
+Total campus consumption (kWh): 302,311.59
+Highest consuming building: building_3 — 115145.00 kWh total
+Peak single reading: 112.17 kWh at 2025-10-08 06:00:00
+
+Top trends:
+- Average daily consumption per building: see output/building_summary.csv
+- Weekly trends and daily totals saved to output
+
+Notes:
+- Data was cleaned: invalid timestamps and kWh rows removed.
+- Dashboard (3 charts) saved as output/dashboard.png
